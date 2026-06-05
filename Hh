@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صدقة جارية لروح جدي</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background-color: #f4f7f6; color: #333; padding: 50px; }
+        .card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); display: inline-block; }
+        h1 { color: #2c3e50; }
+        .counter { font-size: 48px; margin: 20px 0; color: #27ae60; }
+        button { font-size: 20px; padding: 10px 30px; background-color: #27ae60; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        button:active { background-color: #219653; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>صدقة جارية لروح جدي الغالي 🤲</h1>
+        <p>اضغط على الزر للتسبيح (سبحان الله وبحمده)</p>
+        <div class="counter" id="count">0</div>
+        <button onclick="tsbeeh()">تسبيح</button>
+    </div>
+
+    <script>
+        let count = 0;
+        function tsbeeh() {
+            count++;
+            document.getElementById('count').innerText = count;
+        }
+    </script>
+</body>
+</html>
